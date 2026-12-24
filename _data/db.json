@@ -1,0 +1,303 @@
+
+{
+  "products": [ 
+    {   
+      "id": 1,
+      "imageUrl": "/childrens-page-images/children1.avif",
+      "title": "A Short Guide to the Bible",
+      "author": "Katy Morgan",
+      "description": "Reading the Bible on your own can be intimidating. But it doesn't have to be! This short, simple guide will equip and inspire kids 8+ to explore God's word for themselves. Features: - Explanations of how the Bible fits together - Brief introductions to the various books and genres - A timeline of the whole Bible story, showing the big picture - Maps - Information about key characters and a fact file about Jesus - Definitions of key words This attractive booklet will provide children aged 8+ with the basic knowledge they need in order to navigate the Bible and see that they can read and enjoy the Bible independently. Written by Katy Morgan, author of award-winning chapter book for tweens The Songs of a Warrior, and designed by Patrick Laurent, illustrator of Soul Fuel for Young Explorers by Bear Grylls.",
+      "price": 4 
+ 
+    },
+    {
+      "id": 2,
+      "imageUrl": "/childrens-page-images/children2.avif",
+      "title": "Children's Rainbow Good News Bible",
+      "author": "Bible Society",
+      "description": "The brand new Children's Rainbow Good News Bible (GNB) is a fantastic first full-text Bible for a child. Created in partnership with RE:QUEST, the Good News Bible: Children’s Rainbow Edition was developed using ideas and feedback from parents, teachers and kids to ensure it provides a brilliant Bible-reading experience.With an educational tone, it is perfect for use in schools, churches and Sunday schools, while the colourful interactions and beautiful illustrations will keep a child engaged as they delve into the text.Features include: Two-colour throughout – helping to break up the text, highlight key information and improve the visual appeal Sixteen beautiful new colour illustrations, chosen by children Key words list, helping to unpack and provide context for some of the main theological concepts found in the Bible Highlighted reading trail that takes the reader through the overarching story of the Bible",
+      "price": 17
+    },
+    {
+      "id": 3,
+      "imageUrl": "/childrens-page-images/children3.avif",
+      "title": "The Kingdom and the King Storybook Bible",
+      "author": "Bob Hartman, Catalina Echeverri",
+      "description": "As seen at Big Church Festival 2025 As they begin to step out into the world, show kids the glory of being part of God’s everlasting kingdom and belonging to Jesus, the promised and reigning King. This beautiful storybook Bible, by beloved author Bob Hartman, is illustrated by Catalina Echeverri, the artist behind the best-selling storybook The Garden, the Curtain and the Cross. The illustrations feature compelling, dramatic, memorable imagery as the storytelling traces the theme of kingship and God’s kingdom throughout Scripture. Kids will encounter the goodness, grandeur and power of God as they enjoy 70 engaging and faithfully told Bible stories spanning from creation to Revelation. They’ll discover what it means to live as God’s people, in God’s kingdom, under Christ’s rule. As they read the great story of the Scriptures, kids will meet the Creator King, the rejected King, the promise-keeping King, and then finally Jesus, God the King on earth. And they'll see how Jesus brings a wonderful new kingdom for all who trust and follow him. Perfect for reading aloud to young children and for independent reading by older children. Each story references which Bible passages are being retold so your family can dig deeper into God’s word.",
+      "price": 18
+
+    },
+    {
+      "id": 4,
+      "imageUrl": "/childrens-page-images/children4.jpg",
+      "title": "The Jesus Storybook Bible - Anglicised Edition",
+      "author": "Sally Lloyd-Jones, Jago",
+      "description": "The Jesus Storybook Bible gives you the full colour, illustrated collection of 44 best loved Bible stories you need to introduce your children to a lifelong love of the wonders of the Bible. Each story, from The Creation, through Noah, Daniel and more, to Jesus and onward to the promise of a new and perfect Heaven, is retold in breathtaking colour and straightforward words ideal for children to hear, read and understand. Reasons to buy and give 'The Jesus Storybook Bible' Helps you introduce 4s to 10s to 44 of the Bible's best loved stories Gives you the wonder of the Bible in beautiful pictures and simple words Starts your children on a lifelong relationship with God's Word Equips you to focus young minds on the world's most wonderful stories Let's you connect the whole Bible with the coming message of Jesus Encourages children to read with you and start reading for themselves Discover anew your own love for the beauty of the Bible's moving stories Easy to read in British English (rather than US English) spellings and sentences The high quality binding, strong covers and premium glossy paper make this a gift to be given with love, received with joy and treasured with delight. Each story – never more than about 100 lines of clearly readable text, is just the right length for bedtime or story-time sharing. And written by award winning English writer of children's books, Sally Lloyd-Jones, The Jesus Storybook Bible is as engaging for grown-ups as it is for children.",
+      "price": 16
+      
+    },
+    {
+      "id": 5,
+      "imageUrl": "/childrens-page-images/children5.webp",
+      "title": "ICB Bible International Children's Bible",
+      "author": "Authentic Media",
+      "description": "The International Children's Bible (ICB) gives you an authentic Bible translated from the original texts specifically for children aged 6 to 12. Unlike many 'children's Bibles' this is not an adult Bible repackaged for children. Written with British English spellings and grammar, it is a new translation that uses words and phrases the children use and understand in English that can be read and the meaning grasped by children reading for themselves. So clear is the language of the International Children's Bible (ICB) that many adults prefer to read this version rather than those written for adults. The key to its success is the simple, direct language and plainly constructed sentences. Laid out in large easy-to-read type and in two columns - which means shorter, easy to follow lines, its short sentences and simple, modern vocabulary together with over 40 pages of maps, illustrations and a dictionary, this Bible is a delight to read for yourself or read aloud to your children. Features Include: Difficult and words expressions are replaced by easier words Easy read 9 point font in short, two column lines Anglicised text with British English spellings and grammar Dictionary/index, explains difficult words and phrases Simple footnotes explain names, customs, and phrases Find-it-in-the-Bible guide God's promises guide List of Bible verses worth remembering Pages for writing y",
+      "price": 8
+
+    },
+    {
+      "id": 6,
+      "imageUrl": "/childrens-page-images/children6.avif",
+      "title": "365 Read-Aloud Bedtime Bible Stories",
+      "author": "Daniel Partner",
+      "description": "365 Read-Aloud Bedtime Bible Stories by Daniel Partner is written specifically for ages 3 to 8. Clear and concise Bible stories just the right length for bedtime stories for children. Here is your all-in-one-book supply of the best-loved Bible stories to delight your children every bedtime for a whole year. All the excitement, adventure, history, and spiritual truths of the Bible are skillfully presented. At the end of each story, you'll even find questions to help stimulate discussion and to help precious young minds understand God's Word. Now you can make the most of bedtime with 365 Read-Aloud Bedtime Bible Stories!",
+      "price": 18
+
+    },
+    {
+      "id": 7,
+      "imageUrl": "/childrens-page-images/children7.avif",
+      "title": "End to End: Mini Bible Timeline",
+      "author": "Alison Mitchell",
+      "description": "A mini Bible Timeline which unfolds to show the big picture of Bible history in a simple, clear format. Includes the main characters and events from both Old and New Testaments.Ideal to give out to children's or youth groups, or to keep tucked inside your Bible. This timeline also comes free with Issue 12 of XTB Bible reading notes for children.",
+      "price": 2
+
+    }
+    ],
+  "childproducts": [
+    {
+      "id": 1,
+      "imageUrl": "/childrens-page-images/child1.webp",
+      "title": "Your Greatest Gift",
+      "author": "Katie Piper",
+      "description": "If we are all powerful creators blessed with the ability to manifest whatever we want in life, why is it so difficult for some people to do so? Is there anything we have to do to “activate” our latent creative abilities as free-willed beings? In his latest book Your Greatest Gift, bestselling author and spiritual explorer Richard Dotts shares the two chance encounters in his life that led him to the realization of his greatest gift. A gift which not only unlocks all our desired manifestations but also has the power to help us transcend the perceived issues and challenges in our lives, whatever they may be. Many years ago while studying the various spiritual traditions, it suddenly dawned on Richard that tapping into our manifestation abilities should be something that anyone can do at will. It should not be something complicated, certainly not something that requires an instruction manual or a PhD to understand. As Richard writes in Your Greatest Gift, “I reasoned that if creation is our birthright, then manifesting should be a fundamental ability that every human being on this planet, regardless of race, background or education can tap into at will. Could it be something so fundamentally simple and obvious that most of us have overlooked?” It wasn’t until the most challenging years of his life that pieces of the puzzle began to fall in place.",
+      "price": 9
+    },
+    {
+      "id": 2,
+        "imageUrl": "/childrens-page-images/child2.jpg",
+        "title": "Squish and Snugg: Little Donkey",
+        "author": "Katherine Walker",
+        "description": "Squish and Snugg: Little Donkey helps toddlers discover the amazing story of the very first Christmas. Complete with a super-soft fur cover shaped as Little Donkey, this beautiful book doubles up as a comforting plush toy for little ones to snuggle, squish, and squeeze. Told from the viewpoint of Little Donkey, young children will discover the story of the birth of Jesus. The simple rhyming text and vibrant illustrations will delight young children. Scan the QR code inside Squish and Snugg: Little Donkey to watch and read aloud! Squish and Snugg: Little Donkey: Makes a wonderful first introduction to the Nativity story for toddlers Provides sensory engagement as kids enjoy the soft, fluffy cover Enables kids to watch and listen along by scanning a QR code Makes the perfect gift idea for Christmas Is suitable for children from 0 plus",
+        "price": 16
+    },
+    {
+      "id": 3,
+        "imageUrl": "/childrens-page-images/child3.jpg",
+        "title": "Little Christmas Tree",
+        "author": "Andrea Skevington, Lorna Hussey",
+        "description": "Deep in the forest, one dark night, it was so cold the stars were shivering in the sky... A dark storm is brewing, and the woodland animals sense danger. The grand, proud trees are determined to fight the storm wind. But the little fir tree knows that it is more important to shelter the frightened birds and animals. When the storm wreaks destruction, she alone is unharmed. And far away, that very night, a baby is born in a manger. The angels who herald the baby's birth scatter shimmering stars as they pass the forest. On which tree do the stars rest? The little fir tree, the one who had shown love. A beautiful board book with a sparkly surprise on the last page!",
+        "price": 10
+    },
+    {
+      "id": 4,
+        "imageUrl": "/childrens-page-images/child4.jpg",
+        "title": "Cracking the Christmas Code",
+        "author": "Catherine MacKenzie",
+        "description": "Unwrap the Greatest Story Ever Told: A Christmas Puzzle Adventure Discover the true meaning of Christmas with this delightful puzzle book that brings the Biblical nativity story to life! Acclaimed children’s author Catherine Mackenzie invites young readers ages 6–8 on an interactive journey through the very first Christmas, combining faith, fun, and learning. Each beautifully illustrated page features engaging puzzles that help children explore the miraculous events in Bethlehem. Follow Mary and Joseph’s journey, help the shepherds find their way to the manger, decode angel messages, and spot differences in scenes of the wise men’s travels. As children solve each puzzle, they’ll discover deeper insights into Jesus’s birth and God’s amazing plan. This 64–page activity book is perfect for: • Sunday school activities • Family devotion time ",
+        "price": 7
+    },
+    {
+      "id": 5,
+        "imageUrl": "/childrens-page-images/child5.jpg",
+        "title": "Mary's Christmas Journey: A Nativity Story",
+        "author": "Carine MacKenzie",
+        "description": "Mary’s Christmas Journey brings the timeless story of Jesus’ birth to life through the eyes of Mary, his mother. Perfect for families looking to share the true meaning of Christmas with their little ones, this beautifully illustrated tale combines biblical accuracy with age–appropriate storytelling. Journey alongside Mary as she receives the miraculous news from an angel, travels to Bethlehem, and witnesses the birth of the Saviour in a humble stable. Experience the wonder of the shepherds’ visit and the majesty of the wise men’s gifts. This book doesn’t just stop at the manger – it continues through Jesus’ early years, giving children a fuller picture of his life and purpose. Key features: Engaging narrative that captures young imaginations Thoughtful explanations of complex theological concepts for young minds Beautiful illustrations that bring the story to life A perfect blend of adventure, miracle, and faith Ideal for bedtime reading, Sunday school lessons, or family devotionals",
+        "price": 2
+    },
+    {
+      "id": 6,
+        "imageUrl": "/childrens-page-images/child6.jpg",
+        "title": "Little Star",
+        "author": "Bethany Beyer",
+        "description": "Tonight a king will be born, and all the stars in heaven are competing to see who can shine the brightest for him. But when the stars see the poor family huddling in the shabby stable, they begin to think that this baby couldn't be a king after all! That is, all the stars except the smallest, loneliest star in the sky, Little Star. He recognizes the baby Jesus as the King of kings and understands His special message of love. Read on to discover the extraordinary way Little Star serves his King on that cold, dark night. Certain to become a Christmas classic, this delightful tale connects the star atop the Christmas tree to the true meaning of Christmas - the birth of Jesus.",
+        "price": 15
+    },
+    {
+      "id": 7,
+        "imageUrl": "/childrens-page-images/child7.webp",
+        "title": "The World's Best Christmas Light: A Light-Up Board Book",
+        "author": "Chelsea Tornetto",
+        "description": "Spark little readers’ holiday spirit with The World’s Best Christmas Light! In this rhyming, read-aloud board book, a family sets out to find the best Christmas lights in town. But the colorful displays and animated figurines can’t compete with the brightest light of all—God’s love shining through a humble nativity scene. With beautiful starlight glowing on the last page, The World’s Best Christmas Light offers children a lovely reminder of the real reason for the season. So many families look forward to seeking out the biggest and brightest Christmas displays on cold winter nights. This sweet board book celebrates that festive tradition with delightful rhymes and engaging illustrations on every page. From cozy homes to spectacular light shows to the very best light of all, children will love this story as they snuggle up close and remember the true meaning of Christmas.",
+        "price": 9
+    }
+  ],
+  "recommendbooks": [
+    {
+      "id": 1,
+      "imageUrl": "/recommend-books/recommend1.jpg",
+      "title": "Grimwood",
+      "author": "Nadia Shireen",
+      "description": "‘Ted and Nancy are my favourite funny foxes EVER.’ – Liz Pichon, author of Tom Gates ‘I CACKLED ALOUD on practically every page. Comic gold, tinged with such tenderness.’ – Kiran Millwood Hargrave ‘Grimwood is like Winnie-the-Pooh written by the Pythons, and so madly inventive and funny I was howling with laughter by the third page. This is about to become a fundamental part of 21st century childhood’ – Caitlin Moran Laugh your head off with this fully-illustrated new series from award-winning Nadia Shireen. Perfect for readers age 7 to 107, fans of Dog Man, Roald Dahl, Mr Gum and David Walliams, and anyone who loves to laugh. Fox cub siblings Ted and Nancy are on the run from Princess Buttons, the scariest street cat in the Big City. They flee for Grimwood, expecting to find refuge in the peaceful countryside. Instead, they are met with thieving eagles, dramatic ducks, riotous rabbits and a whole host of unusual characters. Grimwood is . . . weird. But when Princess Buttons tracks them down, Nancy and Ted and the animals of Grimwood must unite in a mind-bending race against time . . .",
+      "price": 7 
+    },
+    {
+      "id": 2,
+      "imageUrl": "/recommend-books/recommend2.jpg",
+      "title": "Leif the Unlucky Viking",
+      "author": "Gary Northfield",
+      "description": "Leif is not unlucky. Yes, he does split his trousers at least once a week. And yes, he's always tripping up and falling down a hole. But he’s determined to become a true Viking hero, just like his dad. Can he unravel the riddles of a witch to find a magical shard of rock that has fallen from a shooting star and wield its mystical powers? He will have to journey deep into the heart of polar bear country, outwitting all kinds of mythological creatures along the way. Thankfully, he has Olaf, the annoying duck, Toki, the nincompoop Puffin, and Flora, the incredibly smelly Muskox, for company. He's going to need all the luck he can get!",
+      "price": 8 
+    },
+    {      
+      "id": 3,
+      "imageUrl": "/recommend-books/recommend3.jpg",
+      "title": "Loki: A Bad God's Guide to Ruling the World",
+      "author": "Katy Morgan",
+      "description": "'This is a magical diary, which should be wondrous thing, but in reality it is a living nightmare . . .' Loki the mighty trickster god has been banished by Odin for bad behaviour to live on Earth as an eleven-year-old boy. Things he cannot do on Earth: reveal his awesome godly powers: Things he MUST do on Earth if he wants to get back home: go to school, do good deeds, write a diary. But this time, Loki has help in the form of a cursed magical ring . . .",
+      "price": 6 },
+    {
+      "id": 4,
+      "imageUrl": "/recommend-books/recommend4.jpg",
+      "title": "Claude in the City",
+      "author": "Alex T. Smith",
+      "description": "When Mr and Mrs Shinyshoes set off for work, Claude decides what adventure he wants to have that day. Today he and Sir Bobblysock go to the city for the very first time. They have tea in a café, go shopping and visit a museum. It is all very normal until ... Claude accidentally foils a robbery and becomes the local hero! 'For emerging readers I recommend the Claude books' Irish Sunday Independent Catch up with ten terrific years of Claude! Read on with: Claude on Holiday Claude in the City Claude at the Circus Claude in the Country Claude in the Spotlight Claude on the Slopes",
+      "price": 4 
+    },
+    {
+      "id": 5,
+      "imageUrl": "/recommend-books/recommend5.jpg",
+      "title": "Rabbit and Bear: Rabbit's Bad Habits",
+      "author": "Julian Gough",
+      "description": "Bear wakes up early from hibernation. If she can't sleep, then at least she can make a snowman. Rabbit has never made a snowman, but he definitely wants to make one that's better than Bear's. But with an avalanche and a hungry wolf heading his way, Rabbit soon realises that it might be nice to have a friend on his side. From novelist and playwright Julian Gough, and the winner of the Roald Dahl Funny Prize, Jim Field, this is a tale of friendship, gravity, and just a little bit of poo. 'Rabbit's Bad Habits is a breath of fresh air in children's fiction, a laugh-out-loud story of rabbit and wolf and bear, of avalanches and snowmen. The sort of story that makes you want to send your children to bed early, so you can read it to them.' Neil Gaiman",
+      "price": 9 
+    },
+    {
+      "id": 6,
+      "imageUrl": "/recommend-books/recommend6.jpg",
+      "title": "Impossible Creatures",
+      "author": "Katherine Rundell ",
+      "description": "'Christopher is stunned when he discovers a Way-Between from our world to the Archipelago: a cluster of magical islands where all the creatures of myth still live and breed and thrive in their thousands. There he meets Mal: a girl from the islands, who is in possession of a flying coat and a baby griffin, and who is being pursued by a killer. Together they embark on an urgent quest to discover why the creatures are suddenly perishing, voyaging across the wild splendour of the Archipelago, where sphinxes hold secrets and centaurs do murder, in a bid to save both the islands and the world beyond them from a rising evil - before it's too late. * THE TIMES CHILDREN'S BOOK OF THE WEEK * THE INDEPENDENT CHILDREN'S BOOK OF THE WEEK * THE DAILY TELEGRAPH CHILDREN'S BOOK OF THE WEEK * SUNDAY TIMES BESTSELLER IN SEPTEMBER 2023",
+      "price": 8 
+    }
+  ],
+  "popular": [
+    {
+      "id": 1,
+      "imageUrl": "/home-page-images/home1-1.jpg",
+      "imageUrlS": "/home-page-images/home1.jpg",
+      "title": "Katabasis",
+      "author": "R.F. Kuang",
+      "description": "Goodreads Choice AwardNominee for Readers' Favorite Fantasy (2025) Dante’s Inferno meets Susanna Clarke’s Piranesi in this all-new dark academia fantasy from R. F. Kuang, the #1 New York Times bestselling author of Babel and Yellowface, in which two graduate students must put aside their rivalry and journey to Hell to save their professor’s soul—perhaps at the cost of their own. \nKatabasis, noun, Ancient Greek: \nThe story of a hero’s descent to the underworld\nAlice Law has only ever had one goal: to become one of the brightest minds in the field of Magick. She has sacrificed everything to make that a reality: her pride, her health, her love life, and most definitely her sanity. All to work with Professor Jacob Grimes at Cambridge, the greatest magician in the world. \nThat is, until he dies in a magical accident that could possibly be her fault.\nGrimes is now in Hell, and she’s going in after him. Because his recommendation could hold her very future in his now incorporeal hands and even death is not going to stop the pursuit of her dreams….\nNor will the fact that her rival, Peter Murdoch, has come to the very same conclusion. With nothing but the tales of Orpheus and Dante to guide them, enough chalk to draw the Pentagrams necessary for their spells, and the burning desire to make all the academic trauma mean anything, they set off across Hell to save a man they don’t even like.",
+      "price": 21
+    },
+    {
+      "id": 2,
+      "imageUrl": "/home-page-images/home2.jpg",
+      "imageUrlS": "/home-page-images/home2-1.jpg",
+      "title": "So Late in the Day",
+      "author": "Claire Keegan",
+      "description": "From the bestselling author, Claire Keegan, an exquisitely written story which finds an unsatisfied man on his bus journey home reflect on the love that got away.\nAN IRISH TIMES BOOK OF THE YEAR\n'A genuine once-in-a-generation writer.' The Times 'Every word is the right word in the right place, and the effect is resonant and deeply moving.' Hilary Mantel 'Claire Keegan makes her moments real - and then she makes them matter.' Colm Tóibín\nAfter an uneventful Friday at the Dublin office, Cathal faces into the long weekend and takes the bus home. There, his mind agitates over a woman named Sabine with whom he could have spent his life, had he acted differently. All evening, with only the television and a bottle of champagne for company, thoughts of this woman and others intrude - and the true significance of this particular date is revealed.\nFrom one of the finest writers working today, Keegan's new story asks if a lack of generosity might ruin what could be between men and women.\nClaire Keegan's book So Late in the Day was a Sunday Times bestseller w/c 02-09-2023",
+      "price": 7
+    },
+    {
+      "id": 3,
+      "imageUrl": "/home-page-images/home3.jpg",
+      "imageUrlS": "/home-page-images/home3-1.jpg",
+      "title": "Mother Mary Comes to Me",
+      "author": "Arundhati Roy",
+      "description": "THE SUNDAY TIMES BESTSELLER\nFOYLES BOOK OF THE YEAR 2025\nAUDIBLE BOOK OF THE YEAR 2025\nBLACKWELL'S NON-FICTION BOOK OF THE YEAR 2025 \nWINNER OF THE GOOGLE PLAY BEST OF 2025 AWARD\nSHORTLISTED FOR WATERSTONES BOOK OF THE YEAR 2025\nThe incredible first memoir from the Booker-winning radical icon Arundhati Roy, author of The God of Small Things\nArundhati Roy’s first work of memoir, this is a soaring account, both intimate and inspiring, of how the author became the person and the writer she is, shaped by circumstance, but above all by her relationship to her extraordinary, singular mother Mary, who she describes as ‘my shelter and my storm’.",
+      "price": 20
+    },
+    {
+      "id": 4,
+      "imageUrl": "/home-page-images/home4.jpg",
+      "imageUrlS": "/home-page-images/home4-1.jpg",
+      "title": "Ocean",
+      "author": "Sir David Attenborough",
+      "description": "David Attenborough's over 70-year career with the BBC has established him as one of the UK's most-loved broadcasters, and the Life series, which he writes and hosts, has helped to form a comprehensive survey of all life on the planet.\nHe studied geology and zoology at Clare College, Cambridge and, after two years' national service with the navy and a brief spell working in publishing, he joined the BBC in 1952. Eventually moving in front of the camera, Attenborough's face and voice gradually became synonymous with the BBC's wildlife output.\nAttenborough has helmed numerous natural history series over the last forty years, beginning with the seminal Life on Earth in 1979 and including hugely acclaimed documentaries such as Blue Planet, Planet Earth and Dynasties. All of these series and many more have produced accompanying books. He has also been a passionate advocate for conservation and combating the effects of climate change, penning works such as A Life on Our Planet which outlines the devastating changes Attenborough has seen to the environment during his lifetime.\nNow in his late nineties, he continues to work on television, film and radio projects for the BBC, Netflix and Sky as well as writing books of his own, providing insightful forewords and introductions to works of natural history and being involved in various publications for children. His bravura 2025 publication Ocean, co-written with Colin Butfield, was shortlisted for Waterstones Book of the Year.",
+      "price": 28
+    },
+    {
+      "id": 5,
+      "imageUrl": "/home-page-images/home5.jpg",
+      "imageUrlS": "/home-page-images/home5-1.jpg",
+      "title": "Power and the Palace",
+      "author": "Valentine Low",
+      "description": "‘Lively . . . peppered with entertaining lines. One of [Low’s] skills as a journalist is an ability to sift through mountains of archive material and pick out the gems’ – Telegraph  \nCovering 200 years of royal history from Queen Victoria to King Charles, and looking forward to the future reign of King William, Power and the Palace is the gossip-laden and highly revelatory account of the relationship between the sovereign and the prime minister – the real story behind The Crown.\nPower and the Palace lifts the lid on the mysterious power nexus at the heart of the British state: the secretive and little understood relationship between the monarchy and the government. In vivid, page-turning prose, Valentine Low takes us behind the scenes of the weekly audience to uncover the ever-changing dynamic between sovereign and prime minister – from the romance and flattery that bound Victoria and Benjamin Disraeli, to the personal and political gulf that separated Elizabeth II from Margaret Thatcher.\nHe reveals how the monarchy has gradually ceded political power over the past two hundred years while behind closed doors fighting to keep its finances secure – ensuring the long-term survival of the institution. But it has not all been smooth sailing, and the book includes moments of dramatic tension when the relationship threatened to unravel.\nBased on nearly 100 interviews with senior politicians, top civil servants, royal aides and constitutional experts, Power and the Palace rewrites our understanding of the political power of the monarchy.",
+      "price": 25
+    },
+    {
+      "id": 6,
+      "imageUrl": "/home-page-images/home6.jpg",
+      "imageUrlS": "/home-page-images/home6-1.jpg",
+      "title": "Fires Which Burned Brightly",
+      "author": "Sebastian Faulks",
+      "description": "'A wise and heartfelt piece of writing' THE TIMES\n'Witty' INDEPENDENT\n'Wry and reflective . . . a soulful look at a life in words' i PAPER\n‘A wonderful portrait of an age, and of a writer’ RORY STEWART, author of Politics on the Edge\n‘Utterly fascinating’ DAVID KYNASTON, author of A Northern Wind\n'Shot through with the kind of depth and detail that can only come from a masterful writer finally turning his pen to his own life. Fresh, wise and finely-wrought' ALICE WINN, author of In Memoriam\n‘As charming and funny in schoolboy episodes as he is thought-provoking in the darker environs of mental health, Sebastian Faulks is always resonant, civilised and sane’ MARK KNOPFLER",
+      "price": 19
+    },
+    {
+      "id": 7,
+      "imageUrl": "/home-page-images/home7.jpg",
+      "title": "The Predicament",
+      "author": "William Boyd ",
+      "description": "Britain's most beloved storyteller returns with a twisting adventure of obsessive love and elegant espionage . . .\n---\n‘Extravagantly enjoyable' THE TIMES\n‘William Boyd once again brings to the spy novel his particular storytelling genius’ MICK HERRON\n‘Boyd is one of my favourite authors – he never disappoints’ KATE ATKINSON\n‘The Predicament is ingenious, thrilling and wonderfully entertaining’ JOHN BANVILLE\n---\nGabriel Dax, travel writer and accidental spy, is back in the shadows. Unable to resist the allure of his MI6 handler, Faith Green, he has returned to a life of secrets and subterfuge. Dax is sent to Guatemala under the guise of covering a tinderbox presidential election, where the ruthless decisions of the Mafia provoke pitch-black warfare in collusion with the CIA.\nAs political turmoil erupts, Gabriel's reluctant involvement deepens. His escape plan leads him to West Berlin, where he uncovers a chilling realisation: there is a plot to assassinate magnetic young President John F. Kennedy. In a race against time, Gabriel must navigate deceit and danger, knowing that the stakes have never been higher . . .\nIn The Predicament, the second novel starring accidental spy Gabriel Dax, William Boyd weaves yet another masterful tale of suspense, loyalty, love and the dark temptations of spy craft.",
+      "price": 18
+    },
+    {
+      "id": 8,
+      "imageUrl": "/home-page-images/home8.jpg",
+      "title": "No Friend to This House",
+      "author": "Hardback Published ",
+      "description": "The perfect Christmas gift for lovers of beautiful books, mythological retellings and literary fiction.\n'An illuminating and often thrilling work of feminist reclamation' – The Guardian\nNo Friend to This House is an extraordinary reimagining of the myth of Medea from the Sunday Times bestselling author of Stone Blind, Natalie Haynes.\nThis is what no one tells you, in the songs sung about Jason and the Argo. This part of his quest has been forgotten, by everyone but me . . .\nJason and his Argonauts set sail to find the Golden Fleece. The journey is filled with danger, for him and everyone he meets. But if he ever reaches the distant land he seeks, he faces almost certain death.\nMedea – priestess, witch, and daughter of a brutal king – has the power to save the life of a stranger. Will she betray her family and her home, and what will she demand in return?\nMedea and Jason seize their one chance of a life together, as the gods intend. But their love is steeped in vengeance from the beginning, and no one – not even those closest to them – will be safe.\nBased on the classic tragedy by Euripides, this is Medea as you've never seen her before . . .\nReaders are loving No Friend to This House:\n‘No Friend to This House is brutal and gut wrenching . . . I loved it!’\n‘No Friend to This House is well paced, intricately woven and very clever - it's a history lesson without the lecture’\n'Haynes once again proves that she's the reigning queen of reimagined myth . . . bold, heartbreaking, and utterly unforgettable. I loved it'",
+      "price": 16
+    },
+    {
+      "id": 9,
+      "imageUrl": "/home-page-images/home9.avif",
+      "title": "The Wedding People",
+      "author": "Alison Espach",
+      "description": "A propulsive and uncommonly wise novel about one unexpected wedding guest and the surprising people who help her start anew.\nIt’s a beautiful day in Newport, Rhode Island, when Phoebe Stone arrives at the grand Cornwall Inn wearing a green dress and gold heels, not a bag in sight, alone. She's immediately mistaken by everyone in the lobby for one of the wedding people, but she’s actually the only guest at the Cornwall who isn’t here for the big event. Phoebe is here because she’s dreamed of coming for years—she hoped to shuck oysters and take sunset sails with her husband, only now she’s here without him, at rock bottom, and determined to have one last decadent splurge on herself. Meanwhile, the bride has accounted for every detail and every possible disaster the weekend might yield except for, well, Phoebe and Phoebe's plan—which makes it that much more surprising when the two women can’t stop confiding in each other.\nIn turns absurdly funny and devastatingly tender, Alison Espach’s The Wedding People is ultimately an incredibly nuanced and resonant look at the winding paths we can take to places we never imagined—and the chance encounters it sometimes takes to reroute us.",
+      "price": 8
+    },
+    {
+      "id": 10,
+      "imageUrl": "/home-page-images/home10.avif",
+      "title": "The London Club",
+      "author": "Andrew Jones",
+      "description": "Stunning newly commissioned photographs by Laura Hodgson of London's private members' clubs\nWritten by Andrew Jones, travel writer for the Financial Times and author of The Buildings of Green Park\nFeaturing a foreword by interior designer Nina Campbell OBE\nAndrew Jones opens the door to 46 of the most beautiful, interesting and unusual London clubs\nLondon has more members’ clubs than any other city. There are clubs for everyone: from actors, plutocrats, aristocrats and bishops to sailors, soldiers, fishermen and spies, as well as journalists, jockeys, architects and æsthetes.\nAndrew Jones opens the door to 46 of the most beautiful, interesting and unusual of these clubs, presenting 300 years of architecture and design. The London Club features the oldest clubs in London as well as the most recent, with perfectly preserved interiors, original furniture and extraordinary collections. From bohemian to bling, shabby to chic, classical and brutal, this is a celebration of variety and beauty, with newly commissioned photographs by Laura Hodgson.\n“From the grandest to the simplest taking in the quirkiest en route, this book is an irresistible journey through London’s clubland.” – From the foreword by Nina Campbell OBE",
+      "price": 48
+    },
+    {
+      "id": 11,
+      "imageUrl": "/home-page-images/home11.avif",
+      "title": "This is For Everyone: Signed Edition",
+      "author": "Tim Berners-Lee - Signed Edition",
+      "description": "A Waterstones, Observer and Financial Times Book of the Year, 2025\nThe instant Sunday Times bestseller\n'Charming, clever, self-effacing, interesting and thoughtful' – The Observer\n'Visionary . . . Full of warmth and humanity' – Kate Bush\n'A remarkable book by a remarkable man' – Mail on Sunday\nThe groundbreaking memoir from the inventor of the World Wide Web, Sir Tim Berners-Lee. This is the story of our modern age.\nThe most influential inventor of the modern world, Sir Tim Berners-Lee is a different kind of visionary. Born in the same year as Bill Gates and Steve Jobs, Berners-Lee famously shared his invention, the World Wide Web, for no commercial reward. Its widespread adoption changed everything, transforming humanity into the first digital species. Through the web, we live, work, dream and connect.\nIn this intimate memoir, Berners-Lee tells the story of his iconic invention, exploring how it launched a new era of creativity and collaboration while unleashing a commercial race that today imperils democracies and polarizes public debate. As the rapid development of artificial intelligence heralds a new era of innovation, Berners-Lee provides the perfect guide to the crucial decisions ahead – and a gripping, in-the-room account of the rise of the online world.",
+      "price": 25
+    },
+    {
+      "id": 12,
+      "imageUrl": "/home-page-images/home12.avif",
+      "title": "A Long Winter",
+      "author": "Colm Toibin",
+      "description": "An unforgettable story about loss and new love from the bestselling author of Brooklyn and Long Island.\n'The most striking example of Tóibín's emotional control . . . [An] eloquent expression of the bond between a mother and a son' – The Guardian\nOne snowy morning, after arguing with her husband, Miquel’s mother walks out from their home high up in the Pyrenees and does not return. With his younger brother stationed far away on military service and his father cast out by the people of the town, Miquel and his father are left to fend for themselves. Together they will be forced to battle the elements, and their resentment of each other, through the long winter.\nMiquel’s desperate searching for his mother is only interrupted when Manolo, an orphaned servant boy from the next village, arrives to help out in the house. As Miquel is forced to confront the reality of his mother's absence, Manolo, with his silences and longing gaze, offers the promise of new love, and another kind of life.\n'A Long Winter evokes loss, loneliness, guilt and survival in a few masterly strokes' – Independent",
+      "price": 13
+    }
+  ],
+  "orderBooks": [
+    {
+      "id": 1,
+      "imageUrl": "/home-event/event1.webp"
+    },
+    {
+      "id": 2,
+      "imageUrl": "/home-event/event2.webp"
+    },
+    {
+      "id": 3,
+      "imageUrl": "/home-event/event3.png"
+    },
+    {
+      "id": 4,
+      "imageUrl": "/home-event/event4.jpg"
+    }
+  ],
+  "rating": [
+    {
+      "rate": 1,
+      "count": 1
+    }
+  ] 
+}
+

@@ -1,0 +1,12 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.terms h2 {
+    @apply text-2xl font-seriThinFont text-white mt-5;
+}
+
+.terms p {
+    @apply font-latoText text-white mt-4 leading-relaxed block;
+}
